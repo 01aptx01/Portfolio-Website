@@ -140,3 +140,17 @@
     animation: none !important;
   }
 }
+
+@media (max-width: 600px) {
+  .contactBox { padding: 2.5rem 1rem; }
+  .emailPillContainer {
+    flex-direction: column;
+    gap: .6rem;
+    width: 100%;
+    border-radius: 1rem;
+    padding: .85rem .35rem;
+  }
+  .emailPillContainer > svg { display: none; }
+  .emailText { font-size: clamp(.75rem, 3.55vw, .95rem); overflow-wrap: anywhere; }
+  .actionButtons { margin-bottom: 0; }
+}

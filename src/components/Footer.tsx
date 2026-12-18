@@ -6,13 +6,7 @@ import styles from "./Footer.module.css";
 import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
 import { profileData } from "@/data/profile";
 
-const ROTATING_TITLES = [
-  "Full-Stack Developer",
-  "UI/UX Architect",
-  "Distributed Systems Engineer",
-  "AI & ML Researcher",
-  "Systems Craftsperson",
-];
+const ROTATING_TITLES = ["Applied AI", "Machine Learning", "Data Engineering", "Thai NLP"];
 
 export default function Footer() {
   const [index, setIndex] = useState(0);
@@ -54,7 +48,7 @@ export default function Footer() {
             </div>
             <div className={styles.authorInfo}>
               <h3 className={styles.authorName}>Teeranan Pakdeekhan</h3>
-              <p className={styles.authorRole}>FULL-STACK & DISTRIBUTED SYSTEMS</p>
+              <p className={styles.authorRole}>AI & DATA ENGINEERING</p>
             </div>
           </div>
 
@@ -73,7 +67,7 @@ export default function Footer() {
         {/* Big Animated Card */}
         <div className={styles.bigBannerCard}>
           <div className={styles.innovatePill}>
-            <span>INNOVATE & BUILD</span>
+            <span>AREAS OF INTEREST</span>
           </div>
 
           <h2
@@ -87,22 +81,22 @@ export default function Footer() {
 
         {/* Navigation Links Row */}
         <nav className={styles.navRow} aria-label="Footer Navigation">
-          <Link href="#hero" className={styles.footerLink}>
+          <Link href="/#hero" className={styles.footerLink}>
             Home
           </Link>
-          <Link href="#about" className={styles.footerLink}>
+          <Link href="/#about" className={styles.footerLink}>
             About
           </Link>
-          <Link href="#capabilities" className={styles.footerLink}>
-            Capabilities
+          <Link href="/#capabilities" className={styles.footerLink}>
+            Skills
           </Link>
-          <Link href="#projects" className={styles.footerLink}>
+          <Link href="/#projects" className={styles.footerLink}>
             Projects
           </Link>
-          <Link href="#experience" className={styles.footerLink}>
+          <Link href="/#experience" className={styles.footerLink}>
             Experience
           </Link>
-          <Link href="#contact" className={styles.footerLink}>
+          <Link href="/#contact" className={styles.footerLink}>
             Contact
           </Link>
         </nav>
@@ -144,7 +138,7 @@ export default function Footer() {
           </div>
 
           <p className={styles.copyrightText}>
-            © {new Date().getFullYear()} Teeranan Pakdeekhan. Crafted with 🧡 & Next.js
+            © {new Date().getFullYear()} Teeranan Pakdeekhan.
           </p>
         </div>
       </div>

@@ -224,3 +224,32 @@
     grid-column: span 12;
   }
 }
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: 2rem 0;
+}
+.filters button {
+  font: inherit;
+  font-size: .9rem;
+  padding: .55rem 1rem;
+  border: 1px solid #d8cbc4;
+  border-radius: 2rem;
+  color: var(--text-primary);
+  background: rgba(255,255,255,.7);
+  cursor: pointer;
+}
+.filters button[aria-pressed="true"] {
+  color: white;
+  background: var(--text-primary, #342c29);
+}
+
+@media (max-width: 480px) {
+  .bentoCard { padding: 1.2rem; min-width: 0; }
+  .cardFooter { gap: .4rem; }
+  .deepDiveLink { scroll-margin-block: 120px; }
+  .metricsList { padding: .8rem; }
+}

@@ -60,35 +60,35 @@ export default function Navbar() {
 
         <ul className={styles.links}>
           <li>
-            <Link href="#about" className={styles.navLink} id="nav-link-about">
+            <Link href="/#about" className={styles.navLink} id="nav-link-about">
               About
             </Link>
           </li>
           <li>
-            <Link href="#capabilities" className={styles.navLink} id="nav-link-capabilities">
-              Capabilities
+            <Link href="/#capabilities" className={styles.navLink} id="nav-link-capabilities">
+              Skills
             </Link>
           </li>
           <li>
-            <Link href="#projects" className={styles.navLink} id="nav-link-projects">
+            <Link href="/#projects" className={styles.navLink} id="nav-link-projects">
               Projects
             </Link>
           </li>
           <li>
-            <Link href="#experience" className={styles.navLink} id="nav-link-experience">
+            <Link href="/#experience" className={styles.navLink} id="nav-link-experience">
               Experience
             </Link>
           </li>
           <li>
-            <Link href="#contact" className={styles.navLink} id="nav-link-contact">
+            <Link href="/#contact" className={styles.navLink} id="nav-link-contact">
               Contact
             </Link>
           </li>
         </ul>
 
         <div className={styles.actions}>
-          <Link href="#contact" className={styles.contactBtn} id="nav-cta-contact">
-            Get In Touch
+          <Link href="/#contact" className={styles.contactBtn} id="nav-cta-contact">
+            Get in Touch
           </Link>
         </div>
       </nav>

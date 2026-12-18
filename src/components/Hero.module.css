@@ -400,6 +400,7 @@
 
   .planeWrapper {
     width: 280px;
+    --plane-scale: 0.52;
     height: 220px;
     margin: -0.5rem 0;
   }

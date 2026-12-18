@@ -9,19 +9,16 @@ export default function About() {
         <div className="section-header reveal">
           <div className="section-pill">
             <Compass size={14} />
-            <span>Philosophy & Background</span>
+            <span>Background</span>
           </div>
-          <h2 className="section-title">Engineering from first principles.</h2>
-          <p className="section-subtitle">
-            Crafting deep modules, verifiable correctness, and high-performance digital systems.
-          </p>
+          <h2 className="section-title">About Me</h2>
         </div>
 
         <div className={`${styles.aboutGrid} revealStagger`}>
           {/* Bio Description Card */}
           <div className={styles.bioCard}>
             <p className={styles.bioLead}>
-              Hi, I&apos;m {profileData.name} — a {profileData.role} dedicated to solving hard software engineering problems.
+              I study Applied Computer Science at King Mongkut’s University of Technology Thonburi (KMUTT).
             </p>
             {profileData.bio.map((paragraph, index) => (
               <p key={index} className={styles.bioParagraph}>

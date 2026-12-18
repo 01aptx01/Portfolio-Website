@@ -124,3 +124,8 @@
     display: none;
   }
 }
+
+@media (max-width: 420px) {
+  .navContainer { gap: .5rem; padding-inline: .8rem; }
+  .contactBtn { padding-inline: .8rem; white-space: nowrap; }
+}

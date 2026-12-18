@@ -1,22 +1,24 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
 import styles from "./Projects.module.css";
-import { projectsData } from "@/data/projects";
+import { featuredProjects } from "@/data/projects";
 import { FolderGit2, ArrowRight, Github, ExternalLink } from "lucide-react";
 import ProjectMarquee from "./ProjectMarquee";
 
 export default function Projects() {
+  const [filter, setFilter] = useState("All");
+  const visible = featuredProjects.filter(p => filter === "All" || p.category === filter);
   return (
     <section className="section" id="projects">
       <div className="container">
         <div className="section-header reveal">
           <div className="section-pill">
             <FolderGit2 size={14} />
-            <span>Featured Engineering</span>
+            <span>Portfolio</span>
           </div>
-          <h2 className="section-title">Systems & Architecture Showcase</h2>
-          <p className="section-subtitle">
-            Curated selection of high-throughput distributed systems, performant frontend engines, and full-stack solutions.
-          </p>
+          <h2 className="section-title">Selected Projects</h2>
         </div>
       </div>
 
@@ -24,8 +26,13 @@ export default function Projects() {
       <ProjectMarquee />
 
       <div className="container">
+        <div className={styles.filters} role="group" aria-label="Filter projects">
+          {["All", "AI & ML", "Data Engineering", "Software Engineering"].map(option => (
+            <button key={option} type="button" aria-pressed={filter === option} onClick={() => setFilter(option)}>{option}</button>
+          ))}
+        </div>
         <div className={`${styles.bentoGrid} revealStagger`}>
-          {projectsData.map((project, index) => {
+          {visible.map((project, index) => {
             // Assign varying bento column spans for visual rhythm
             const gridClass =
               index === 0
@@ -43,7 +50,6 @@ export default function Projects() {
                 <div>
                   <div className={styles.cardHeader}>
                     <span className={styles.categoryBadge}>{project.category}</span>
-                    <span className={styles.timeline}>{project.timeline}</span>
                   </div>
 
                   <h3 className={styles.projectTitle}>{project.title}</h3>
@@ -76,7 +82,7 @@ export default function Projects() {
                     className={styles.deepDiveLink}
                     id={`link-deepdive-${project.slug}`}
                   >
-                    <span>Read Architecture Spec</span>
+                    <span>View Project</span>
                     <ArrowRight size={16} />
                   </Link>
 
@@ -110,6 +116,9 @@ export default function Projects() {
               </article>
             );
           })}
+        </div>
+        <div className={styles.filters}>
+          <a className="btn-secondary" href="https://github.com/01aptx01?tab=repositories">All projects on GitHub ↗</a>
         </div>
       </div>
     </section>

@@ -12,13 +12,13 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Teeranan Pakdeekhan (Dew) — Full-Stack Software Engineer & Systems Architect",
-  description: "Personal developer portfolio showcasing high-throughput systems, resilient cloud microservices, and ethereal user interfaces crafted with precision.",
-  keywords: ["Software Engineer", "Full-Stack Developer", "Next.js", "TypeScript", "Distributed Systems", "Backend Engineer", "Teeranan Pakdeekhan"],
+  title: "Teeranan Pakdeekhan (Dew) — AI, Machine Learning & Data Engineering",
+  description: "Teeranan Pakdeekhan’s projects in Thai language processing, machine learning, and financial data engineering.",
+  keywords: ["Teeranan Pakdeekhan", "Applied AI", "Machine Learning", "Data Engineering", "Thai NLP"],
   authors: [{ name: "Teeranan Pakdeekhan" }],
   openGraph: {
-    title: "Teeranan Pakdeekhan (Dew) — Full-Stack Software Engineer",
-    description: "End-to-end software engineering, distributed systems, and frontend craft.",
+    title: "Teeranan Pakdeekhan (Dew) — AI, Machine Learning & Data Engineering",
+    description: "Teeranan Pakdeekhan’s projects in Thai language processing, machine learning, and financial data engineering.",
     type: "website",
     locale: "en_US",
   },

@@ -150,19 +150,20 @@ export default function Hero() {
         <div className={styles.bottomRow}>
           <div className={styles.bottomCard}>
             <p className={styles.bodyDescription}>
+              <strong>{profileData.role}</strong><br />
               {profileData.tagline}
             </p>
 
             <div className={styles.actionGroup}>
               {/* Signature Slate Navy Pill */}
               <Link href="#projects" className={styles.primaryPill} id="hero-btn-projects">
-                <span>Explore Projects</span>
+                <span>View Projects</span>
                 <ArrowRight size={16} />
               </Link>
 
               {/* Soft Peach Translucent Pill */}
               <Link href="#contact" className={styles.secondaryPill} id="hero-btn-contact">
-                <span>Get In Touch</span>
+                <span>Get in Touch</span>
                 <ArrowUpRight size={16} />
               </Link>
             </div>

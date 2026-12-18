@@ -104,12 +104,9 @@ export default function Experience() {
         <div className="section-header reveal">
           <div className="section-pill">
             <Briefcase size={14} />
-            <span>Career & Education</span>
+            <span>Background</span>
           </div>
-          <h2 className="section-title">Milestones & Experience</h2>
-          <p className="section-subtitle">
-            A chronological narrative of contributions, roles, and engineering impact.
-          </p>
+          <h2 className="section-title">Experience & Education</h2>
         </div>
 
         <div ref={timelineRef} className={`${styles.timelineContainer} revealStagger`}>

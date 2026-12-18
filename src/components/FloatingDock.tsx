@@ -22,7 +22,7 @@ interface DockItem {
 const dockItems: DockItem[] = [
   { id: "hero", label: "Home", icon: <Home size={19} /> },
   { id: "about", label: "About Me", icon: <User size={19} /> },
-  { id: "capabilities", label: "Capabilities", icon: <Briefcase size={19} /> },
+  { id: "capabilities", label: "Skills", icon: <Briefcase size={19} /> },
   { id: "projects", label: "Projects", icon: <FolderGit2 size={19} /> },
   { id: "experience", label: "Milestones", icon: <GraduationCap size={19} /> },
   { id: "contact", label: "Get in Touch", icon: <MessageSquare size={19} /> },

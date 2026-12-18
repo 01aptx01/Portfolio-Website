@@ -22,7 +22,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!project) return { title: "Project Not Found" };
 
   return {
-    title: `${project.title} — Architecture & Case Study`,
+    title: `${project.title} — Teeranan Pakdeekhan`,
     description: project.tagline,
   };
 }
@@ -49,7 +49,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
           <div className={styles.metaRow}>
             <span className={styles.category}>{project.category}</span>
             <span className={styles.timelineRole}>
-              {project.role} • {project.timeline}
+              {project.role}
             </span>
           </div>
 
@@ -85,7 +85,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
         </header>
 
         {/* Highlight Metrics */}
-        <section className={styles.metricsBanner} aria-label="Key Performance Indicators">
+        <section className={styles.metricsBanner} aria-label="Highlights">
           {project.metrics.map((metric, index) => (
             <div key={index} className={styles.metricTile}>
               <span className={styles.metricDot} />
@@ -96,13 +96,13 @@ export default function ProjectDetailPage({ params }: PageProps) {
 
         {/* Deep Dive Grid */}
         <div className={styles.detailGrid}>
-          {/* Left Column: System Architecture & Challenges */}
+          {/* Left Column: Overview & Challenges */}
           <div>
             {/* Architecture Overview */}
             <article className={styles.contentCard}>
               <h2 className={styles.sectionHeading}>
                 <Cpu size={20} color="var(--accent-coral)" />
-                <span>System Architecture</span>
+                <span>Overview</span>
               </h2>
               <p className={styles.bodyText}>{project.architecture.overview}</p>
 
@@ -114,7 +114,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
                   color: "var(--text-primary)",
                 }}
               >
-                Key Architecture Components
+                Method
               </h3>
               <ul className={styles.componentsList}>
                 {project.architecture.keyComponents.map((component, cIdx) => (
@@ -160,21 +160,22 @@ export default function ProjectDetailPage({ params }: PageProps) {
               )}
             </article>
 
-            {/* Engineering Challenges & Solutions */}
+            {project.challenges.length > 0 && (
             <article className={styles.contentCard}>
               <h2 className={styles.sectionHeading}>
                 <AlertCircle size={20} color="var(--accent-coral)" />
-                <span>Engineering Challenges & Solutions</span>
+                <span>Project Notes</span>
               </h2>
               {project.challenges.map((challenge, chIdx) => (
                 <div key={chIdx} className={styles.challengeBox}>
-                  <div className={styles.problemTitle}>Challenge: {challenge.problem}</div>
+                  <div className={styles.problemTitle}>{challenge.problem}</div>
                   <div className={styles.solutionText}>
-                    <strong>Engineering Solution:</strong> {challenge.solution}
+                    {challenge.solution}
                   </div>
                 </div>
               ))}
             </article>
+            )}
           </div>
 
           {/* Right Column: Project Overview & Tech Breakdown */}
@@ -190,7 +191,7 @@ export default function ProjectDetailPage({ params }: PageProps) {
             <aside className={styles.contentCard}>
               <h2 className={styles.sectionHeading}>
                 <Layers size={20} color="var(--accent-coral)" />
-                <span>Technologies & Frameworks</span>
+                <span>Tools and Topics</span>
               </h2>
               <div className={styles.techChips}>
                 {project.techStack.map((tech) => (

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import styles from "./Contact.module.css";
 import { profileData } from "@/data/profile";
-import { Mail, Copy, Check, Github, Linkedin, FileText, Send } from "lucide-react";
+import { Mail, Copy, Check, Github, Linkedin, Send } from "lucide-react";
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -22,12 +22,12 @@ export default function Contact() {
         <div className={`${styles.contactBox} reveal`}>
           <div className="section-pill" style={{ marginBottom: "1.5rem" }}>
             <Mail size={14} />
-            <span>Initiate Collaboration</span>
+            <span>Contact</span>
           </div>
 
-          <h2 className={styles.contactTitle}>Let&apos;s build something exceptional.</h2>
+          <h2 className={styles.contactTitle}>Get in Touch</h2>
           <p className={styles.contactSubtitle}>
-            Whether you have a complex distributed systems challenge, an ambitious web application, or a high-impact engineering role.
+            I welcome inquiries about internships and early-career roles in machine learning, applied AI, and data engineering.
           </p>
 
           {/* 1-Click Copyable Email Pill */}
@@ -66,51 +66,24 @@ export default function Contact() {
               id="btn-send-email"
             >
               <Send size={16} />
-              <span>Send Direct Email</span>
-            </a>
-            <a
-              href={profileData.resumeUrl || "https://www.canva.com"}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary"
-              id="btn-view-resume"
-            >
-              <FileText size={16} />
-              <span>View Resume (Canva)</span>
-            </a>
-          </div>
-
-          {/* Social Profiles */}
-          <div className={styles.socialRow}>
-            <a
-              href={profileData.socials.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.socialLink}
-              aria-label="GitHub Profile"
-              id="social-github"
-            >
-              <Github size={20} />
+              <span>Email Me</span>
             </a>
             <a
               href={profileData.socials.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className={styles.socialLink}
-              aria-label="LinkedIn Profile"
-              id="social-linkedin"
+              className="btn-secondary"
+              id="btn-view-linkedin"
             >
-              <Linkedin size={20} />
+              <Linkedin size={16} />
+              <span>View LinkedIn</span>
             </a>
-            <a
-              href={`mailto:${profileData.email}`}
-              className={styles.socialLink}
-              aria-label="Direct Email"
-              id="social-mail-direct"
-            >
-              <Mail size={20} />
+            <a className="btn-secondary" href={profileData.socials.github}>
+              <Github size={16} />
+              <span>GitHub</span>
             </a>
           </div>
+
         </div>
       </div>
     </section>

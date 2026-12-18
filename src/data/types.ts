@@ -9,10 +9,9 @@ export interface Project {
   title: string;
   tagline: string;
   description: string;
-  category: "Full-Stack" | "Backend & Systems" | "Frontend & UI" | "AI & Machine Learning";
+  category: "AI & ML" | "Data Engineering" | "Software Engineering";
   featured: boolean;
   role: string;
-  timeline: string;
   techStack: string[];
   githubUrl?: string;
   liveUrl?: string;

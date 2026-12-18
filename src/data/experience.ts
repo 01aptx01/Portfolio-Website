@@ -7,24 +7,16 @@ export const experienceData: ExperienceItem[] = [
     location: "Bangkok, Thailand",
     period: "2024 - Present",
     type: "Work",
-    highlights: [
-      "Supported university academic research and department operations under the KMUTT Student Employment Scholarship Program (ทุนจ้างงานนักศึกษา).",
-      "Assisted computer science faculty with laboratory curriculum, automated testing setups, and student technical infrastructure.",
-      "Collaborated with academic peers on distributed algorithms and applied machine learning research prototypes."
-    ],
+    highlights: ["Supported faculty research and helped prepare laboratory exercises and automated tests.", "Worked with classmates on distributed algorithms and machine learning experiments."],
     technologies: ["Python", "TypeScript", "Linux", "Git", "Applied Research", "Machine Learning"],
   },
   {
-    role: "Lead Systems Architect (Capstone Project)",
+    role: "Software Developer (Capstone Project)",
     company: "Department of Applied Computer Science, KMUTT",
     location: "Bangkok, Thailand",
     period: "2024 - 2025",
     type: "Milestone",
-    highlights: [
-      "Architected a decoupled Agent-Server distributed vending fleet platform with resilient state synchronization.",
-      "Designed low-latency protocol communication between edge IoT vending controllers and central management microservices.",
-      "Engineered real-time telemetry dashboards and automated fault recovery mechanisms."
-    ],
+    highlights: ["Connected Raspberry Pi controllers to a central server for a vending machine project.", "Developed a dashboard to monitor machine status remotely."],
     technologies: ["TypeScript", "Node.js", "Docker", "Distributed Systems", "WebSockets", "REST APIs"],
   },
   {
@@ -33,11 +25,7 @@ export const experienceData: ExperienceItem[] = [
     location: "Bangkok, Thailand",
     period: "2024 - 2028 (Expected)",
     type: "Education",
-    highlights: [
-      "Cumulative GPAX: 3.50 / 4.00, demonstrating strong academic excellence across theoretical and applied computer science.",
-      "Core coursework: Distributed Systems, Machine Learning, Data Structures & Algorithms, Network Security, Database Systems, and Operating Systems.",
-      "Recipient of KMUTT University Student Work-Study Scholarship (ทุนจ้างงานนักศึกษา)."
-    ],
+    highlights: ["Coursework included machine learning, algorithms, computer networks, and distributed computing.", "Received a KMUTT work-study scholarship."],
     technologies: ["Data Structures & Algorithms", "Machine Learning", "Distributed Computing", "Computer Networks", "Database Systems"],
   },
 ];
