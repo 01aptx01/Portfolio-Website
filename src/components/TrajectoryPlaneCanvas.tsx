@@ -412,7 +412,8 @@ export default function TrajectoryPlaneCanvas() {
       rawMouseClientY = e.clientY;
       hasMouseMoved = true;
     };
-    window.addEventListener("mousemove", onMouseMove);
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reducedMotion) window.addEventListener("mousemove", onMouseMove);
 
     let animId = 0;
     let lastTime = performance.now() / 1000;
@@ -615,7 +616,7 @@ export default function TrajectoryPlaneCanvas() {
         trailCtx.fill();
       }
 
-      animId = requestAnimationFrame(render);
+      if (!reducedMotion) animId = requestAnimationFrame(render);
     };
 
     animId = requestAnimationFrame(render);

@@ -424,3 +424,15 @@
     transform: none !important;
   }
 }
+
+.skyDetails { position: absolute; inset: 0; z-index: 3; pointer-events: none; color: #bd879b; }
+.skyStarOne, .skyStarTwo, .skyStarThree { position: absolute; animation: skyTwinkle 5s ease-in-out infinite; }
+.skyStarOne { top: 20%; left: 13%; font-size: 1.8rem; }
+.skyStarTwo { top: 32%; right: 12%; font-size: 2rem; animation-delay: 1.2s; color: #8da5bc; }
+.skyStarThree { bottom: 20%; left: 20%; font-size: 1.2rem; animation-delay: 2s; }
+.skyTrail { position: absolute; top: 24%; left: 18%; width: 105px; height: 48px; border-top: 1.5px dashed rgba(140,117,135,.45); border-radius: 50%; transform: rotate(-12deg); }
+.welcomeTag { display: inline-flex; align-items: center; gap: .65rem; padding: .5rem .9rem; border: 1px solid rgba(180,148,155,.5); border-radius: 999px; background: rgba(255,250,247,.82); color: #765766; font-size: .68rem; font-weight: 800; letter-spacing: .16em; box-shadow: 0 5px 20px rgba(91,69,86,.08); }
+.welcomeTag span { color: #c37f9b; }
+@keyframes skyTwinkle { 0%,100% { transform: translateY(0) rotate(-10deg) scale(.85); opacity: .65; } 50% { transform: translateY(-8px) rotate(10deg) scale(1.12); opacity: 1; } }
+@media (max-width: 768px) { .skyStarOne { top: 16%; left: 8%; } .skyStarTwo { top: 29%; right: 7%; } .skyStarThree { bottom: 34%; left: 8%; } .skyTrail { display: none; } }
+@media (prefers-reduced-motion: reduce) { .skyStarOne, .skyStarTwo, .skyStarThree { animation: none; } }

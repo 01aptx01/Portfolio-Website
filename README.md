@@ -2,9 +2,9 @@
 
 # 🌅 Teeranan Pakdeekhan — Portfolio Website
 
-**An ultra-premium, type-safe developer portfolio & case study engine built with Next.js (App Router), TypeScript, and pure CSS Modules.**
+**A developer portfolio built with Next.js, TypeScript, and CSS Modules.**
 
-[![Next.js](https://img.shields.io/badge/Next.js-14.2.23-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-14.2.35-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![CSS Modules](https://img.shields.io/badge/CSS%20Modules-Pure%20Vanilla-ff69b4?style=for-the-badge&logo=css3&logoColor=white)](https://github.com/css-modules/css-modules)
 [![CI/CD Pipeline](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/01aptx01/Portfolio-Website/actions/workflows/ci-cd.yml)
@@ -22,9 +22,9 @@
 
 ## 📖 Overview
 
-The **Editorial Developer Portfolio** is an interactive, tactile web experience crafted for **Teeranan Pakdeekhan (Dew)** — Computer Science Undergraduate (Class of 2028, GPAX 3.5), Software Engineer & Distributed Systems Researcher.
+The **Editorial Developer Portfolio** is an interactive, tactile web experience crafted for **Teeranan Pakdeekhan (Dew)** — Applied Computer Science student (expected graduation 2028, GPAX 3.5), with projects in machine learning and data engineering.
 
-Designed around morning dawn lighting aesthetics, editorial typography, and buttery 60/120fps physics animations, the website showcases production projects, core engineering disciplines, academic research, and technical milestones without third-party CSS framework overhead.
+Designed around morning dawn lighting aesthetics, editorial typography, and buttery 60/120fps physics animations, the website showcases academic and personal projects, skills, and education without third-party CSS framework overhead.
 
 ### ✨ Highlights at a Glance
 
@@ -33,9 +33,9 @@ Designed around morning dawn lighting aesthetics, editorial typography, and butt
 - **Glassmorphic Floating Dock**: macOS-inspired bottom quick navigation pill with active section indicators, interactive tooltips, and automatic Hero-screen suppression.
 - **Physics-Damped Experience Timeline**: Real-time `requestAnimationFrame` (RAF) lerp-damped scroll progress line with a glowing head follower and expanding milestone rings.
 - **Authentic Brand Tech Marquee**: Dual-stream endless ticker rendering official vector SVG tech logos with monochromatic frosted glass cards.
-- **Core Engineering Disciplines**: Four-pillar capabilities grid (Distributed Systems, AI/NLP, Full-Stack 3D, and Systems Architecture).
+- **Technical Skills**: Applied AI and NLP, machine learning, data engineering, and backend infrastructure.
 - **Decoupled Data Architecture**: Strongly typed TypeScript single-source-of-truth modules (`src/data/*`) separating content completely from markup.
-- **Static Site Generation (SSG)**: Blazing fast sub-second load times with pre-rendered HTML and dynamic project case studies (`/projects/[slug]`).
+- **Static Site Generation (SSG)**: Pre-rendered HTML and project case studies (`/projects/[slug]`).
 
 ---
 
@@ -60,8 +60,8 @@ Each section has been photographed with tightly-cropped, high-resolution viewpor
 ![About Section Preview](docs/assets/preview/about-preview.png)
 
 - **Tactile Glass Card**: High-contrast typography on frosted translucent backdrop (`backdrop-filter: blur(16px)`).
-- **Core Principles**: Highlights detailing production resilience, distributed architectures, and continuous research.
-- **Key Metrics**: Quantified academic metrics including Year 3 status and GPAX 3.5.
+- **Core Principles**: Highlights in Thai NLP, model evaluation, and data workflows.
+- **Key Metrics**: Academic and internship availability information.
 
 ---
 
@@ -71,17 +71,17 @@ Each section has been photographed with tightly-cropped, high-resolution viewpor
 ![Marquee and Capabilities Preview](docs/assets/preview/marquee-capabilities-preview.png)
 
 - **Authentic Vector Logos**: Official SVGs for Next.js, TypeScript, React, Node.js, Python, PostgreSQL, Docker, Tailwind CSS, and Git.
-- **Engineering Disciplines**: Four focused competency cards covering Distributed Systems & Backend, AI & Machine Learning, Full-Stack & Interactive 3D, and Systems Architecture.
+- **Engineering Disciplines**: Four competency cards covering applied AI, machine learning, data engineering, and backend infrastructure.
 
 ---
 
 ### 4. Bento Grid Project Showcase
-> Asymmetrical visual hierarchy prioritizing flagship software engineering case studies.
+> A responsive grid highlighting projects in AI, data engineering, and software engineering.
 
 ![Bento Grid Projects Preview](docs/assets/preview/bento-projects-preview.png)
 
-- **Feature Distribution**: 2-column flagship feature card complemented by balanced secondary system cards.
-- **Live Metrics & Tags**: Domain pills (Distributed Systems, NLP & ML, Low-level Systems, Cybersecurity).
+- **Feature Distribution**: Project cards with a filter for each category.
+- **Metrics & Tags**: Project highlights and technology labels.
 - **Direct Case Studies**: Seamless navigation to dedicated `/projects/[slug]` deep-dive routes.
 
 ---
@@ -95,7 +95,7 @@ Each section has been photographed with tightly-cropped, high-resolution viewpor
 #### Architecture Diagram & Technical Decisions
 ![Project Detail Architecture](docs/assets/preview/project-detail-architecture.png)
 
-- **Impact Metric Pills**: Quantified results (e.g., *"< 120ms Latency"*, *"100k+ Events/sec"*).
+- **Impact Metric Pills**: Results and project highlights drawn from the project data.
 - **Architecture Callout Block**: Visual system flow diagrams and technical stack breakdowns.
 - **Return Navigation**: Seamless back-button preserving scroll state and user orientation.
 
@@ -137,7 +137,7 @@ Each section has been photographed with tightly-cropped, high-resolution viewpor
 
 ![Footer Section Preview](docs/assets/preview/footer-preview.png)
 
-- **Blur-Fade Role Cycler**: Smooth Gaussian-blur and scale-interpolated text transition cycling through engineering disciplines (*"Full-Stack Developer"*, *"UI/UX Architect"*, *"Distributed Systems Engineer"*, *"AI & ML Researcher"*).
+- **Blur-Fade Role Cycler**: Smooth Gaussian-blur and scale-interpolated text transition cycling through engineering disciplines (*"Applied AI"*, *"Machine Learning"*, *"Data Engineering"*, *"Thai NLP"*).
 - **Author Identity**: Gradient monogram badge with name, role subtitle, and one-click back-to-top trigger.
 - **Footer Navigation & Social Hub**: Direct anchor links and frosted circular icons for GitHub, LinkedIn, and direct mail.
 
@@ -195,7 +195,7 @@ Portfolio-Website/
 | **Framework** | [Next.js 14 App Router](https://nextjs.org/) | React Server Components (RSC), built-in static optimization (SSG), and zero-layout-shift routing. |
 | **Language** | [TypeScript 5](https://www.typescriptlang.org/) | Strict type contracts across all domain models, component props, and dynamic route params. |
 | **Styling** | Pure CSS Modules | Zero-runtime CSS overhead, 100% style encapsulation, no build-time Tailwind generation delay. |
-| **Animation Physics** | `requestAnimationFrame` + Lerp | Hardware-accelerated 60/120fps smooth interpolation for 3D flight canvas and timeline tracking. |
+| **Animation Physics** | `requestAnimationFrame` + Lerp | Animation-frame interpolation for the flight canvas and timeline. |
 | **Typography** | [Outfit](https://fonts.google.com/specimen/Outfit) via `next/font` | Clean geometric sans-serif loaded with zero Cumulative Layout Shift (CLS). |
 | **Data Layer** | Decoupled TypeScript Modules | Pure separation of concerns: edit profile, projects, or milestones in `src/data/` without touching JSX. |
 
@@ -243,7 +243,7 @@ npm run lint         # ESLint Next.js Core Web Vitals checks
 All personal and technical content is isolated in `src/data/`:
 
 ### 1. Personal Profile & Links
-Edit [`src/data/profile.ts`](file:///f:/ComSci/Coding/Project/Portfolio-Website/src/data/profile.ts):
+Edit [`src/data/profile.ts`](src/data/profile.ts):
 ```typescript
 export const profileData = {
   name: "Teeranan Pakdeekhan",
@@ -258,10 +258,10 @@ export const profileData = {
 ```
 
 ### 2. Projects & Case Studies
-Edit [`src/data/projects.ts`](file:///f:/ComSci/Coding/Project/Portfolio-Website/src/data/projects.ts) to add or modify project case studies, metrics, and architecture details.
+Edit [`src/data/projects.ts`](src/data/projects.ts) to add or modify project case studies, metrics, and architecture details.
 
 ### 3. Milestones & Experience
-Edit [`src/data/experience.ts`](file:///f:/ComSci/Coding/Project/Portfolio-Website/src/data/experience.ts) to adjust academic roles, research contributions, and timelines.
+Edit [`src/data/experience.ts`](src/data/experience.ts) to adjust academic roles, research contributions, and timelines.
 
 ---
 

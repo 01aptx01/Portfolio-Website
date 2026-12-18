@@ -48,7 +48,7 @@ export default function Footer() {
             </div>
             <div className={styles.authorInfo}>
               <h3 className={styles.authorName}>Teeranan Pakdeekhan</h3>
-              <p className={styles.authorRole}>AI & DATA ENGINEERING</p>
+              <p className={styles.authorRole}>AI/ML & DATA ENGINEERING</p>
             </div>
           </div>
 

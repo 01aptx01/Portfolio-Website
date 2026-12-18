@@ -8,8 +8,13 @@ import { Mail, Copy, Check, Github, Linkedin, Send } from "lucide-react";
 export default function Contact() {
   const [copied, setCopied] = useState(false);
 
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText(profileData.email);
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(profileData.email);
+    } catch {
+      window.location.href = `mailto:${profileData.email}`;
+      return;
+    }
     setCopied(true);
     setTimeout(() => {
       setCopied(false);
@@ -25,9 +30,14 @@ export default function Contact() {
             <span>Contact</span>
           </div>
 
+          <div className={styles.postcard} aria-hidden="true">
+            <span className={styles.postcardTrail} />
+            <span className={styles.postcardPlane}><Send size={23} /></span>
+            <span className={styles.postcardSparkle}>✦</span>
+          </div>
           <h2 className={styles.contactTitle}>Get in Touch</h2>
           <p className={styles.contactSubtitle}>
-            I welcome inquiries about internships and early-career roles in machine learning, applied AI, and data engineering.
+            I am available for AI/ML and data engineering internships from 1 June to 15 December 2027 in Bangkok, on-site, hybrid, or remote.
           </p>
 
           {/* 1-Click Copyable Email Pill */}
@@ -43,6 +53,7 @@ export default function Contact() {
             <div
               className={`${styles.copyButton} ${copied ? styles.copiedToast : ""}`}
               aria-live="polite"
+              role="status"
             >
               {copied ? (
                 <>
@@ -62,7 +73,7 @@ export default function Contact() {
           <div className={styles.actionButtons}>
             <a
               href={`mailto:${profileData.email}?subject=Engineering%20Inquiry`}
-              className="btn-primary"
+              className={`btn-primary ${styles.sendButton}`}
               id="btn-send-email"
             >
               <Send size={16} />

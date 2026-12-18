@@ -104,8 +104,8 @@ export default function Hero() {
         <Image
           src={getAssetPath("/images/trajectory/cloud-source-2.png")}
           alt=""
-          width={960}
-          height={420}
+          width={1584}
+          height={712}
           priority
           className={styles.cloudImg}
         />
@@ -116,14 +116,19 @@ export default function Hero() {
         <Image
           src={getAssetPath("/images/trajectory/cloud-source-1.png")}
           alt=""
-          width={580}
-          height={380}
+          width={1410}
+          height={871}
           priority
           className={styles.cloudImg}
         />
       </div>
 
+      <div className={styles.skyDetails} aria-hidden="true">
+        <span className={styles.skyStarOne}>✦</span><span className={styles.skyStarTwo}>✧</span><span className={styles.skyStarThree}>✳</span>
+        <span className={styles.skyTrail} />
+      </div>
       <div className={styles.heroContainer}>
+        <div className={styles.welcomeTag}><span aria-hidden="true">✦</span> HELLO, I’M DEW <span aria-hidden="true">✦</span></div>
         {/* Centerpiece Stage: Split Typography & Live 3D WebGL Origami Paper Airplane */}
         <h1 className={styles.stageRow} ref={stageRowRef} aria-label="Teeranan Pakdeekhan">
           {/* Left Hero Word */}
@@ -151,7 +156,10 @@ export default function Hero() {
           <div className={styles.bottomCard}>
             <p className={styles.bodyDescription}>
               <strong>{profileData.role}</strong><br />
-              {profileData.tagline}
+              {profileData.tagline}<br /><br />
+              KMUTT Applied Computer Science · Expected graduation 2028<br />
+              AI/ML &amp; Data Engineering internships · 1 June–15 December 2027<br />
+              Bangkok · On-site, hybrid or remote
             </p>
 
             <div className={styles.actionGroup}>

@@ -154,3 +154,12 @@
   .emailText { font-size: clamp(.75rem, 3.55vw, .95rem); overflow-wrap: anywhere; }
   .actionButtons { margin-bottom: 0; }
 }
+
+.postcard { position: relative; display: flex; align-items: center; justify-content: center; width: 86px; height: 65px; margin: 0 auto 1rem; border: 1px solid #dec7cc; border-radius: 15px; background: rgba(255,248,246,.85); color: #a66a7e; box-shadow: 0 5px 15px rgba(110,83,100,.08); transform: rotate(-5deg); }
+.postcardPlane { display: inline-flex; transition: transform .35s ease; }
+.postcardTrail { position: absolute; left: 13px; bottom: 17px; width: 23px; border-top: 1.5px dashed #c9a1ae; transform: rotate(-22deg); }
+.postcardSparkle { position: absolute; right: -7px; top: -11px; font-size: 1.1rem; color: #bd849e; }
+.contactBox:hover .postcardPlane, .contactBox:focus-within .postcardPlane { transform: translate(5px,-5px) rotate(-8deg); }
+.sendButton svg { transition: transform .25s ease; }
+.sendButton:hover svg, .sendButton:focus-visible svg { transform: translate(3px,-3px); }
+@media (prefers-reduced-motion: reduce) { .postcardPlane, .sendButton svg { transition: none; } .contactBox:hover .postcardPlane, .contactBox:focus-within .postcardPlane, .sendButton:hover svg, .sendButton:focus-visible svg { transform: none; } }

@@ -69,6 +69,12 @@ export default function ProjectDetailPage({ params }: PageProps) {
                 <span>Source Code (GitHub)</span>
               </a>
             )}
+            {project.evidenceUrl && (
+              <a href={project.evidenceUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+                <ExternalLink size={18} />
+                <span>Evaluation Evidence</span>
+              </a>
+            )}
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
@@ -160,6 +166,24 @@ export default function ProjectDetailPage({ params }: PageProps) {
               )}
             </article>
 
+            {project.benchmark && (
+              <article className={styles.contentCard}>
+                <h2 className={styles.sectionHeading}>Retrieval Results</h2>
+                <p className={styles.bodyText}>CCL test set · 3,729 questions · CPU batch encoding and ranking</p>
+                <div className={styles.tableWrapper}>
+                  <table className={styles.benchmarkTable}>
+                    <thead><tr><th scope="col">Method</th><th scope="col">Recall@5</th><th scope="col">MRR@10</th><th scope="col">ms / query</th></tr></thead>
+                    <tbody>{project.benchmark.map(row => <tr key={row.method}><th scope="row">{row.method}</th><td>{row.recall}</td><td>{row.mrr}</td><td>{row.latency}</td></tr>)}</tbody>
+                  </table>
+                </div>
+              </article>
+            )}
+            {project.limitations && (
+              <article className={styles.contentCard}>
+                <h2 className={styles.sectionHeading}>Scope and Limitations</h2>
+                <ul className={styles.componentsList}>{project.limitations.map(item => <li key={item} className={styles.componentItem}>{item}</li>)}</ul>
+              </article>
+            )}
             {project.challenges.length > 0 && (
             <article className={styles.contentCard}>
               <h2 className={styles.sectionHeading}>

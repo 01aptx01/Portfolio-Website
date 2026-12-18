@@ -175,3 +175,9 @@
   font-weight: 500;
   color: var(--text-secondary);
 }
+
+.routeNote { margin-top: .65rem; color: #657284; font-size: .95rem; }
+.routeNote span { color: #bf829a; }
+.routePlane { position: absolute; bottom: -8px; left: -7px; color: #a6647d; fill: #fff7f1; transform: rotate(135deg); z-index: 2; }
+.timelineProgressLine::after { opacity: .55; }
+@media (prefers-reduced-motion: reduce) { .routePlane { display: none; } }

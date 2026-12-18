@@ -254,3 +254,11 @@
   .deepDiveLink { scroll-margin-block: 120px; }
   .metricsList { padding: .8rem; }
 }
+
+.sectionNote { margin-top: .65rem; color: #657284; font-size: .95rem; }
+.sectionNote span { color: #bf829a; padding-left: .3rem; }
+.projectStamp { display: inline-flex; align-items: center; gap: .35rem; color: #8a697a; font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+.projectStamp svg { transform: rotate(-18deg); transition: transform .35s ease; }
+.bentoCard:hover .projectStamp svg, .bentoCard:focus-within .projectStamp svg { transform: translate(4px, -4px) rotate(-18deg); }
+.bentoCard:focus-within { border-color: rgba(238,155,124,.7); box-shadow: var(--shadow-card-hover); }
+@media (prefers-reduced-motion: reduce) { .projectStamp svg { transition: none; } .bentoCard:hover .projectStamp svg, .bentoCard:focus-within .projectStamp svg { transform: rotate(-18deg); } }

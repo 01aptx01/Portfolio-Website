@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import styles from "./Experience.module.css";
 import { experienceData } from "@/data/experience";
-import { Briefcase } from "lucide-react";
+import { Briefcase, Plane } from "lucide-react";
 
 export default function Experience() {
   const timelineRef = useRef<HTMLDivElement>(null);
@@ -107,6 +107,7 @@ export default function Experience() {
             <span>Background</span>
           </div>
           <h2 className="section-title">Experience & Education</h2>
+          <p className={styles.routeNote}>The journey so far <span aria-hidden="true">✦</span></p>
         </div>
 
         <div ref={timelineRef} className={`${styles.timelineContainer} revealStagger`}>
@@ -119,7 +120,7 @@ export default function Experience() {
             className={styles.timelineProgressLine}
             style={{ height: "0%" }}
             aria-hidden="true"
-          />
+          ><Plane className={styles.routePlane} size={17} /></div>
 
           {experienceData.map((item, index) => {
             return (
@@ -138,7 +139,7 @@ export default function Experience() {
                   </div>
 
                   <div className={styles.companyRow}>
-                    <span>{item.company}</span> • <span>{item.location}</span>
+                    <span>{item.company}</span> • <span>{item.location}</span> • <span>{item.type === "Milestone" ? "Academic project" : item.type === "Education" ? "Education" : "Research and student assistance"}</span>
                   </div>
 
                   <ul className={styles.highlightsList}>

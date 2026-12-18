@@ -4,12 +4,12 @@ import { useState } from "react";
 import Link from "next/link";
 import styles from "./Projects.module.css";
 import { featuredProjects } from "@/data/projects";
-import { FolderGit2, ArrowRight, Github, ExternalLink } from "lucide-react";
-import ProjectMarquee from "./ProjectMarquee";
+import { FolderGit2, ArrowRight, Github, ExternalLink, Plane } from "lucide-react";
 
 export default function Projects() {
   const [filter, setFilter] = useState("All");
-  const visible = featuredProjects.filter(p => filter === "All" || p.category === filter);
+  const order = ["thai-legal-rag", "etf-volatility", "restaurant-reputation-intelligence", "async-task-queue", "capstone-distributed-vending", "crop-recommendation"];
+  const visible = [...featuredProjects].sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug)).filter(p => filter === "All" || p.category === filter);
   return (
     <section className="section" id="projects">
       <div className="container">
@@ -19,11 +19,10 @@ export default function Projects() {
             <span>Portfolio</span>
           </div>
           <h2 className="section-title">Selected Projects</h2>
+          <p className={styles.sectionNote}>A few stops along the way <span aria-hidden="true">✦</span></p>
         </div>
       </div>
 
-      {/* Semplice-Inspired Interactive Project Visual Showcase */}
-      <ProjectMarquee />
 
       <div className="container">
         <div className={styles.filters} role="group" aria-label="Filter projects">
@@ -32,14 +31,10 @@ export default function Projects() {
           ))}
         </div>
         <div className={`${styles.bentoGrid} revealStagger`}>
-          {visible.map((project, index) => {
+          {visible.map((project) => {
             // Assign varying bento column spans for visual rhythm
             const gridClass =
-              index === 0
-                ? styles.cardCol8
-                : index === 1
-                ? styles.cardCol4
-                : styles.cardCol6;
+              styles.cardCol6;
 
             return (
               <article
@@ -50,6 +45,7 @@ export default function Projects() {
                 <div>
                   <div className={styles.cardHeader}>
                     <span className={styles.categoryBadge}>{project.category}</span>
+                    <span className={styles.projectStamp} aria-hidden="true"><Plane size={13} /> {String(order.indexOf(project.slug) + 1).padStart(2, "0")}</span>
                   </div>
 
                   <h3 className={styles.projectTitle}>{project.title}</h3>

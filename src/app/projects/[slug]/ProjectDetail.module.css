@@ -226,3 +226,7 @@
     grid-template-columns: 1fr;
   }
 }
+
+.tableWrapper { overflow-x: auto; }
+.benchmarkTable { width: 100%; border-collapse: collapse; text-align: left; color: var(--text-primary); font-size: .9rem; }
+.benchmarkTable th, .benchmarkTable td { padding: .65rem .75rem; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }

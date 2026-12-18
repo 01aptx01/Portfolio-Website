@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MotionObserver from "@/components/MotionObserver";
+import { getAssetPath } from "@/lib/basePath";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -12,13 +13,14 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  icons: { icon: getAssetPath("/icon.svg") },
   title: "Teeranan Pakdeekhan (Dew) — AI, Machine Learning & Data Engineering",
-  description: "Teeranan Pakdeekhan’s projects in Thai language processing, machine learning, and financial data engineering.",
+  description: "Applied Computer Science student at KMUTT seeking AI/ML and data engineering internships in Bangkok, 1 June–15 December 2027.",
   keywords: ["Teeranan Pakdeekhan", "Applied AI", "Machine Learning", "Data Engineering", "Thai NLP"],
   authors: [{ name: "Teeranan Pakdeekhan" }],
   openGraph: {
     title: "Teeranan Pakdeekhan (Dew) — AI, Machine Learning & Data Engineering",
-    description: "Teeranan Pakdeekhan’s projects in Thai language processing, machine learning, and financial data engineering.",
+    description: "Applied Computer Science student at KMUTT seeking AI/ML and data engineering internships in Bangkok, 1 June–15 December 2027.",
     type: "website",
     locale: "en_US",
   },

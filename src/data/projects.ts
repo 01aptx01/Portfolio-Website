@@ -3,7 +3,7 @@ import { Project } from "./types";
 export const projectsData: Project[] = [
   {
     "slug": "thai-legal-rag",
-    "title": "Thai Legal RAG",
+    "title": "Thai Legal Retrieval Benchmark",
     "category": "AI & ML",
     "role": "Information retrieval",
     "featured": true,
@@ -17,10 +17,17 @@ export const projectsData: Project[] = [
     "tagline": "How accurately can a search engine find the relevant section of Thai law?",
     "description": "The benchmark covers retrieval at the level of individual legal provisions.",
     "metrics": [
-      "Four retrieval methods",
-      "BGE-M3 scored 0.861 on Recall@5"
+      "3,729 test questions · four retrieval methods",
+      "Recall@5: BGE-M3 0.861 · TF-IDF 0.692"
     ],
-    "image": "/images/projects/nova-ui.jpg",
+    "evidenceUrl": "https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab/tree/main/docs/evaluation-results/test-20261205",
+    "limitations": ["Results cover retrieval on the CCL benchmark, not answer generation. The timing is batch encoding and ranking on CPU, excluding shared tokenization and index construction.", "One vector per provision can miss specific details in long passages."],
+    "benchmark": [
+      { "method": "Binary BoW", "recall": "0.655", "mrr": "0.542", "latency": "0.295" },
+      { "method": "TF-IDF", "recall": "0.692", "mrr": "0.558", "latency": "0.313" },
+      { "method": "Word2Vec", "recall": "0.501", "mrr": "0.380", "latency": "0.283" },
+      { "method": "BGE-M3", "recall": "0.861", "mrr": "0.741", "latency": "19.707" }
+    ],
     "architecture": {
       "overview": "Each section of a statute forms one search result. The study compares four ways to represent the same text, from word counts to multilingual embeddings.",
       "keyComponents": [
@@ -54,7 +61,7 @@ export const projectsData: Project[] = [
       "Thai sentiment analysis",
       "XGBoost and XLM-RoBERTa"
     ],
-    "image": "/images/projects/cloud-pulse.jpg",
+    "limitations": ["A mismatch between text and star rating is a signal for review, not proof of fraud."],
     "architecture": {
       "overview": "The project examines how well a multilingual transformer handles the language customers use in restaurant reviews. A dashboard presents the results.",
       "keyComponents": [
@@ -77,20 +84,24 @@ export const projectsData: Project[] = [
     "featured": true,
     "techStack": [
       "Python",
-      "ETFs",
+      "pandas",
+      "Parquet",
       "Forecasting"
     ],
     "githubUrl": "https://github.com/01aptx01/datasci-and-dataen-project",
-    "tagline": "A daily pipeline prepares price data for volatility forecasts and portfolio risk estimates.",
+    "tagline": "A batch pipeline prepares daily price data for volatility forecasts and portfolio risk estimates.",
     "description": "The portfolio contains SPY, IEF, and GLD, representing equities, bonds, and gold.",
     "metrics": [
       "Three exchange-traded funds",
-      "Daily batch processing"
+      "Daily price data · batch processing"
     ],
-    "image": "/images/projects/hyper-log.jpg",
+    "evidenceUrl": "https://github.com/01aptx01/datasci-and-dataen-project/blob/main/docs/ml-results/06_champion_adwin_only.md",
+    "limitations": ["The dashboard reads a frozen snapshot. Automated hosting and prospective evaluation are outside the implemented workflow.", "Historical replay simulates label availability, but the later-downloaded source snapshot does not establish whether each price was available on its historical date."],
     "architecture": {
+      "dataFlow": "Yahoo Finance → validation → curated Parquet → features and labels → training → historical replay → dashboard snapshot",
       "overview": "The pipeline checks price data for SPY, IEF, and GLD before creating training features and targets. Historical replay shows how forecasts would have performed over time.",
       "keyComponents": [
+        "Yahoo Finance prices are checked against a data contract and an XNYS trading calendar before curated daily data is saved as Parquet.",
         "The pipeline forecasts volatility for each fund separately.",
         "Portfolio risk estimates combine information across the three funds."
       ]
@@ -110,19 +121,18 @@ export const projectsData: Project[] = [
     "featured": true,
     "techStack": [
       "Python",
-      "Docker",
-      "ML"
+      "Machine Learning"
     ],
-    "githubUrl": "https://github.com/01aptx01/crop-recommendation-system-for-smart-farming",
+    "githubUrl": "https://github.com/01aptx01/crop-recommendation-system-for-smart-farming/tree/try-another",
     "tagline": "Two models address different farming decisions. One recommends a crop and the other estimates its yield.",
-    "description": "The project covers model training and API deployment for two prediction tasks.",
+    "description": "A research prototype exploring crop classification and yield estimation.",
     "metrics": [
       "Crop classification",
       "Yield regression"
     ],
-    "image": "/images/projects/aether-stream.jpg",
+    "limitations": ["The linked branch describes a research prototype. Agricultural recommendations require validation before real-world use."],
     "architecture": {
-      "overview": "A containerized API exposes both predictions so applications can request them without running training notebooks.",
+      "overview": "This research prototype explores a two-stage workflow for crop recommendations and yield estimates.",
       "keyComponents": [
         "The classifier returns a crop category.",
         "The regression model estimates a numerical yield."
@@ -153,7 +163,6 @@ export const projectsData: Project[] = [
       "Raspberry Pi controllers",
       "Remote monitoring"
     ],
-    "image": "/images/projects/aether-stream.jpg",
     "architecture": {
       "overview": "Each machine runs a Python agent that handles physical devices locally. The server communicates with the agents over Socket.IO.",
       "keyComponents": [
@@ -182,12 +191,11 @@ export const projectsData: Project[] = [
     ],
     "githubUrl": "https://github.com/01aptx01/practice-queue-and-container",
     "tagline": "A live dashboard tracks background jobs as workers process a queue under load.",
-    "description": "The test environment simulates jobs with varying workloads in Docker containers.",
+    "description": "The test environment simulates jobs with varying workloads in Docker containers. The repository includes Locust for load testing.",
     "metrics": [
       "Background workers",
       "Live queue monitoring"
     ],
-    "image": "/images/projects/hyper-log.jpg",
     "architecture": {
       "overview": "Flask accepts jobs and Celery workers process them independently. Redis stores queue state and results.",
       "keyComponents": [

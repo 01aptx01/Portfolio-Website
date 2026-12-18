@@ -16,6 +16,9 @@ export interface Project {
   githubUrl?: string;
   liveUrl?: string;
   metrics: string[];
+  evidenceUrl?: string;
+  limitations?: string[];
+  benchmark?: { method: string; recall: string; mrr: string; latency: string }[];
   image?: string;
   challenges: {
     problem: string;

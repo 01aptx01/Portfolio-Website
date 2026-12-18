@@ -36,6 +36,9 @@ export default function WhatIDo() {
         <div className={`${styles.grid} revealStagger`}>
           {capabilities.map((item, index) => (
             <article key={index} className={styles.card}>
+              <div className={styles.cardTop} aria-hidden="true">
+                <span className={styles.skillStamp}>✦ {String(index + 1).padStart(2, "0")}</span>
+              </div>
               <div className={styles.iconWrapper} aria-hidden="true">
                 {item.icon}
               </div>
