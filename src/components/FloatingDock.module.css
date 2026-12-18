@@ -186,7 +186,7 @@
   }
 }
 
-@media (max-width: 360px) {
-  .dockWrapper { width: calc(100% - .5rem); }
+@media (max-width: 375px) {
+  .sendButton { display: none; }
   .dockContainer { padding-inline: .25rem; gap: 0; }
 }
