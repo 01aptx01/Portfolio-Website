@@ -262,3 +262,7 @@
 .bentoCard:hover .projectStamp svg, .bentoCard:focus-within .projectStamp svg { transform: translate(4px, -4px) rotate(-18deg); }
 .bentoCard:focus-within { border-color: rgba(238,155,124,.7); box-shadow: var(--shadow-card-hover); }
 @media (prefers-reduced-motion: reduce) { .projectStamp svg { transition: none; } .bentoCard:hover .projectStamp svg, .bentoCard:focus-within .projectStamp svg { transform: rotate(-18deg); } }
+
+.bentoCard::after { content: ""; position: absolute; right: 1.2rem; bottom: 4.8rem; width: 12px; height: 12px; background: #d6aec0; opacity: .75; pointer-events: none; clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%); }
+.bentoCard:nth-child(3n + 2) { background-image: linear-gradient(140deg, rgba(255,255,255,.2), rgba(239,225,240,.25)); }
+.categoryBadge { border-style: dashed; }

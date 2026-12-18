@@ -1,6 +1,5 @@
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import FlightNotes from "@/components/FlightNotes";
 import TechMarquee from "@/components/TechMarquee";
 import WhatIDo from "@/components/WhatIDo";
 import Projects from "@/components/Projects";
@@ -13,7 +12,6 @@ export default function Home() {
     <>
       <Hero />
       <About />
-      <FlightNotes />
       <Projects />
       <Experience />
       <TechMarquee />

@@ -163,3 +163,5 @@
 .sendButton svg { transition: transform .25s ease; }
 .sendButton:hover svg, .sendButton:focus-visible svg { transform: translate(3px,-3px); }
 @media (prefers-reduced-motion: reduce) { .postcardPlane, .sendButton svg { transition: none; } .contactBox:hover .postcardPlane, .contactBox:focus-within .postcardPlane, .sendButton:hover svg, .sendButton:focus-visible svg { transform: none; } }
+
+.contactBox::after { content: ""; position: absolute; top: 1.3rem; right: 1.5rem; width: 52px; height: 16px; background: repeating-linear-gradient(110deg, rgba(211,163,180,.55) 0 7px, rgba(246,217,225,.7) 7px 14px); transform: rotate(9deg); pointer-events: none; }

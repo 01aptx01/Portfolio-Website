@@ -128,7 +128,7 @@ export default function Hero() {
         <span className={styles.skyTrail} />
       </div>
       <div className={styles.heroContainer}>
-        <div className={styles.welcomeTag}><span aria-hidden="true">✦</span> HELLO, I’M DEW <span aria-hidden="true">✦</span></div>
+
         {/* Centerpiece Stage: Split Typography & Live 3D WebGL Origami Paper Airplane */}
         <h1 className={styles.stageRow} ref={stageRowRef} aria-label="Teeranan Pakdeekhan">
           {/* Left Hero Word */}
@@ -154,13 +154,14 @@ export default function Hero() {
         {/* Trajectory Bottom-Right Editorial Subtext & Actions */}
         <div className={styles.bottomRow}>
           <div className={styles.bottomCard}>
-            <p className={styles.bodyDescription}>
-              <strong>{profileData.role}</strong><br />
-              {profileData.tagline}<br /><br />
-              KMUTT Applied Computer Science · Expected graduation 2028<br />
-              AI/ML &amp; Data Engineering internships · 1 June–15 December 2027<br />
-              Bangkok · On-site, hybrid or remote
-            </p>
+            <div className={styles.introNote}>
+              <span className={styles.introLabel}><span aria-hidden="true">✦</span> HELLO, I’M DEW</span>
+              <p className={styles.bodyDescription}>
+                <strong>{profileData.role}</strong><br />
+                Building useful things with data and machine learning.
+              </p>
+              <p className={styles.availability}>Internship · Jun 1–Dec 15, 2027 <span aria-hidden="true">✦</span> Bangkok</p>
+            </div>
 
             <div className={styles.actionGroup}>
               {/* Signature Slate Navy Pill */}
